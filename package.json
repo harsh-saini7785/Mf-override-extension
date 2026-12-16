@@ -1,0 +1,9 @@
+{
+  "name": "mf-override-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One-click start + import-map override for mPokket CWJ micro-frontends",
+  "scripts": {
+    "agent": "node agent/server.js"
+  }
+}

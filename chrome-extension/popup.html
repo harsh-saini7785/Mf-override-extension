@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <div class="title"><span class="prompt">❯</span> mf-override<span class="cursor"></span></div>
+      <div id="agent" class="status wait">agent …</div>
+    </header>
+    <div class="info">
+      <div id="page" class="page">tab: …</div>
+      <div id="summary" class="summary"></div>
+    </div>
+    <div id="banner" class="banner hidden"></div>
+    <label class="search">
+      <span>grep</span>
+      <input id="filter" type="text" placeholder="name, module or port" autocomplete="off" spellcheck="false" autofocus />
+    </label>
+    <main id="list">
+      <div class="empty"><span class="spin"></span> connecting to agent…<div class="bar"></div></div>
+    </main>
+    <section id="console" class="hidden">
+      <div class="console-head">
+        <span id="logsTitle"></span>
+        <span>
+          <button id="copyLogs" class="link">copy</button>
+          <button id="closeLogs" class="link">close ✕</button>
+        </span>
+      </div>
+      <pre id="logs"></pre>
+    </section>
+    <footer>
+      <button id="clearAll">Clear all overrides</button>
+      <button id="stopAll" class="warn">Stop all servers</button>
+      <button id="stopAgent" class="warn">Stop agent</button>
+    </footer>
+    <script src="shared.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "MF Override (mPokket CWJ)",
+  "version": "1.0.0",
+  "description": "List micro-frontends, start their dev server and override them in the current tab with one click.",
+  "action": {
+    "default_title": "MF Override",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "storage",
+    "tabs",
+    "nativeMessaging"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:7979/*",
+    "https://*.mpokket.in/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzDbymMslJa8slnP+HjTtJSIq3mHZ0dhh7uD0sLYx3U7vIYK07Poy9coNA/UOQLxf6xkB0qNPFuimWK9wqj6OEWg2nD7wWjOQUEMfNIyNjzn5R7WpjNYhaVUBg3d686uIWp4rSeOrlfOkxKmceKxbjLsAUEV2ZrpQ7WVhaxaPZUv/OjkO32vLkSVzoqry+6i6jhZuxYKLmuLizJL9k4G/4DK7MNFRzRe6z+GecLE4AFoW9L05SzEpr0erJrBSVa6dPZ6zdyM6hucx9iPy3+20R84lMetQne+aWkce/YbZkbPxFw/zIUEVdYn1VBLq0Av3gDwrxd2wZnx5Ec4kPbA3cwIDAQAB"
+}

@@ -1,0 +1,153 @@
+{
+  "reposRoot": "/home/harshsani/Documents/mpokket-monorepo/cwj-web-journey",
+  "agentPort": 7979,
+  "watchPolling": false,
+  "mfs": [
+    {
+      "id": "auth",
+      "label": "Auth (revamp)",
+      "repo": "apps/auth-revamp",
+      "port": 8080,
+      "file": "mpokket-mf-auth-revamp.js",
+      "modules": [
+        "@mpokket/mf-auth",
+        "@mpokket/mf-auth-revamp"
+      ]
+    },
+    {
+      "id": "registration",
+      "label": "Registration (revamp)",
+      "repo": "apps/registration-revamp",
+      "port": 8081,
+      "file": "mpokket-mf-registration-revamp.js",
+      "modules": [
+        "@mpokket/mf-registration",
+        "@mpokket/mf-registration-revamp"
+      ]
+    },
+    {
+      "id": "onboarding",
+      "label": "Onboarding",
+      "repo": "apps/onboarding",
+      "port": 8082,
+      "file": "mpokket-mf-onboarding.js",
+      "modules": [
+        "@mpokket/mf-onboarding"
+      ]
+    },
+    {
+      "id": "disbursement-secure",
+      "label": "Disbursement (secure)",
+      "repo": "apps/secure-disbursement",
+      "port": 8083,
+      "file": "mpokket-mf-disbursement.js",
+      "modules": [
+        "@mpokket/mf-disbursement",
+        "@mpokket/mf-disbursement-secure"
+      ]
+    },
+    {
+      "id": "disbursement-unsecure",
+      "label": "Disbursement (unsecure)",
+      "repo": "apps/unsecure-disbursement",
+      "port": 8096,
+      "file": "mpokket-mf-disbursement-unsecure.js",
+      "modules": [
+        "@mpokket/mf-disbursement-unsecure"
+      ]
+    },
+    {
+      "id": "repayment-secure",
+      "label": "Repayment (secure)",
+      "repo": "apps/secure-repayment",
+      "port": 8084,
+      "file": "mpokket-mf-repayment.js",
+      "modules": [
+        "@mpokket/mf-repayment",
+        "@mpokket/mf-repayment-secure"
+      ]
+    },
+    {
+      "id": "repayment-unsecure",
+      "label": "Repayment (unsecure)",
+      "repo": "apps/unsecure-repayment",
+      "port": 8095,
+      "file": "mpokket-mf-repayment.js",
+      "modules": [
+        "@mpokket/mf-repayment-unsecure"
+      ]
+    },
+    {
+      "id": "homepage",
+      "label": "Homepage",
+      "repo": "apps/homepage",
+      "port": 8094,
+      "file": "mpokket-mf-homepage.js",
+      "modules": [
+        "@mpokket/mf-homepage"
+      ]
+    },
+    {
+      "id": "sidepanel",
+      "label": "Sidepanel (revamp)",
+      "repo": "apps/sidepanel-revamp",
+      "port": 8093,
+      "file": "mpokket-mf-sidepanel-revamp.js",
+      "modules": [
+        "@mpokket/mf-sidepanel",
+        "@mpokket/mf-sidepanel-revamp"
+      ]
+    },
+    {
+      "id": "footer",
+      "label": "Footer (revamp)",
+      "repo": "apps/footer-revamp",
+      "port": 8091,
+      "file": "mpokket-mf-footer-revamp.js",
+      "modules": [
+        "@mpokket/mf-footer",
+        "@mpokket/mf-footer-revamp"
+      ]
+    },
+    {
+      "id": "legacy",
+      "label": "Legacy (existing project)",
+      "repo": "apps/legacy",
+      "port": 8089,
+      "file": "mpokket-mf-existing-project.js",
+      "modules": [
+        "@mpokket/mf-existing-project"
+      ]
+    },
+    {
+      "id": "webview",
+      "label": "Webview",
+      "repo": "apps/webview",
+      "port": 8097,
+      "file": "mpokket-mf-webview.js",
+      "modules": [
+        "@mpokket/mf-webview"
+      ]
+    },
+    {
+      "id": "shared-utils",
+      "label": "Shared utils",
+      "repo": "packages/shared-utils",
+      "port": 8088,
+      "file": "mpokket-shared-utils.js",
+      "modules": [
+        "@mpokket/shared-utils"
+      ]
+    },
+    {
+      "id": "react-shared-component",
+      "label": "React shared components",
+      "repo": "packages/react-shared-components",
+      "port": 8087,
+      "file": "mpokket-react-shared-component.js",
+      "modules": [
+        "@mpokket/react-shared-component"
+      ]
+    }
+  ]
+}
