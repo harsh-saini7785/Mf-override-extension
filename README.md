@@ -1,3 +1,5 @@
+<img width="586" height="607" alt="image" src="https://github.com/user-attachments/assets/ea1ee6b8-ab1c-44ad-83ef-11c59a91a4a7" />
+
 # MF Override
 
 One-click "start dev server + override" for the CWJ single-spa micro-frontends.
